@@ -1,0 +1,38 @@
+﻿steppyngstounes
+===============
+
+.. automodule:: steppyngstounes
+
+   
+   
+   
+
+   
+   
+   
+
+   
+   
+   
+
+   
+   
+   
+
+
+
+.. rubric:: Modules
+
+.. autosummary::
+   :toctree:
+   :recursive:
+
+   checkpointStepper
+   fixedStepper
+   parsimoniousStepper
+   pidStepper
+   pseudoRKQSStepper
+   scaledStepper
+   sequenceStepper
+   stepper
+
